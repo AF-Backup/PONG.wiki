@@ -1,3 +1,5 @@
+v1.4 Correcciones
+
 v1.3 Mejoras a diseño
 
 v1.2 Puntaje, configuración inicial y fin del juego
